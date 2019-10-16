@@ -1,0 +1,18 @@
+Welcome to the EXP_Documents wiki
+
+.things to do
+. create intellisense image insert
+. create IntelliSense Tip admonition insert
+. create leet level one for robot names
+. create alien species generator
+. create anthro species and name generator
+
+.thots to do
+. persona generation names
+.. anthros - generated
+.. robots - fabricated
+.. aliens - evolved
+. Robots names in leet (l33t) level one
+. 
+
+
