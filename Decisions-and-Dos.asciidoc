@@ -13,6 +13,7 @@ Welcome to the EXP_Documents wiki
 .. robots - fabricated
 .. aliens - evolved
 . Robots names in leet (l33t) level one
-. 
+. change name of attribute level or prime attributes to robotic attribute.
+
 
 
