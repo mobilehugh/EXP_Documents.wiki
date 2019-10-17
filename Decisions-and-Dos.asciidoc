@@ -14,6 +14,9 @@ Welcome to the EXP_Documents wiki
 .. aliens - evolved
 . Robots names in leet (l33t) level one
 . change name of attribute level or prime attributes to robotic attribute.
+. extend the robot size table to small, medium, large
+.. extra large and extra small are not for players.
+.. maybe utilize the alien size table
 
 
 
