@@ -1,5 +1,11 @@
-= Welcome to the EXP_Documents wiki!
+= EXP Docs
+ 
+. Everything is in the repo.
+.. asciidoc .adoc files
+.. editing comments as comments
+. Antora tool chain.
+. Project Folder holds plans and problems
 
-Here is where ideas are being kept.
-With time this will be wiki. 
+
+
 
